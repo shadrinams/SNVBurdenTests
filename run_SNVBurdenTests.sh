@@ -2,7 +2,7 @@
 # ------------------------------------------------------------------------------
 # Script Name:    run_SNVBurdenTests.sh
 # Description:    Burden testing for rare non-coding SNVs using a sliding window analysis
-# Author:         Mariya Shadrina
+# Author:         Mariya Shadrina, Alejandro Martin-Trujillo
 # Date:           Aug 1, 2025
 # License:        MIT (see above)
 # ------------------------------------------------------------------------------
